@@ -55,4 +55,4 @@ Contact
 For any questions or feedback, please contact us at:
 
 Phone: 8951374619
-Email: omkarvh56@gmail.com
+Email: admin@annapurneshwaripg.in
